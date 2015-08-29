@@ -16,45 +16,53 @@ Welcome to the javatraining wiki!
 
 In order to learn the new code base and get to grips with the Java ecosystem you've been handed a bunch of support tickets to solve.
 
-1. A customer reports that when she compares a `widget2000` item with a `widget2001` item that the result is saying that they're equal.
+## A customer reports that when she compares a `widget2000` item with a `widget2001` item that the result is saying that they're equal.
 
-* Write a test case to prove this support ticket
-* Write a test case to test what the correct behaviour should be
-* Alter the implementation to fix the bug
-* Remove the test case that proved the bug
-* Refactor the implementation to be less verbose about its casting and to be more readable
+1. Write a test case to prove this support ticket
+1. Write a test case to test what the correct behaviour should be
+1. Alter the implementation to fix the bug
+1. Remove the test case that proved the bug
+1. Refactor the implementation to be less verbose about its casting and to be more readable
 
-1. A customer has reported that they were able to Internal Discount Coupons into the cart!
+## A customer has reported that they were able to Internal Discount Coupons into the cart!
 
-* Write a test case to prove this support ticket
-* Write a test case to test that the Cart is restricted to Items (can you?)
-* Alter the implementation to ensure that the cart can only hold items
-* Remove the test case that proved the bug
-* Refactor the implementation to be less verbose about its casting and to be more readable
-* Are any other methods impacted by this change?  Can you refactor them to be simpler?
+1. Write a test case to prove this support ticket
+1. Write a test case to test that the Cart is restricted to Items (can you?)
+1. Alter the implementation to ensure that the cart can only hold items
+1. Remove the test case that proved the bug
+1. Refactor the implementation to be less verbose about its casting and to be more readable
+1. Are any other methods impacted by this change?  Can you refactor them to be simpler?
 
-1. The order numbering system has hit 32_000_000_000 but the Shopping cart can't deal with that large a number, please fix!
+## The order numbering system has hit 32_000_000_000 but the Shopping cart can't deal with that large a number, please fix!
 
-1. Customers are complaining that sometimes they become a different Person in their cart?
+1. Write a test to see if you can replicate this behaviour (can you?)
+1. Allow for larger orderIDs
 
-* Write a test to see if you can replicate this behaviour
-* Protect the cart!
+## Customers are complaining that sometimes they become a different Person in their cart?
 
-1. In the recent upgrade all customers complained they're getting the same order id of 250
+1. Write a test to see if you can replicate this behaviour
+1. Protect the cart!
 
-* Write a test to see if you can replicate this behaviour
-* Ensure that a sensible order generation technique is put in place (Random?, Incremental?)
-** Ensure that no 2 instances of the Cart can have the same order id...
+## In the recent upgrade all customers complained they're getting the same order id of 250
 
-1. During a code review a business analyst picked up that `Person` should really be `User`.  Use IntelliJ to refactor this in one step.  Try to pick up String references etc as well in that refactor step
+1. Write a test to see if you can replicate this behaviour
+1. Ensure that a sensible order generation technique is put in place (Random?, Incremental?)
+1. Ensure that no 2 instances of the Cart can have the same order id...
 
-1. The code is not well organised into packages.  Put domain objects into their own package, APIs into another and services in another.
+## During a code review a business analyst picked up that `Person` should really be `User`.
 
-1. When looking at the Shopper screen you are unable to go back to the Cart!
+1. Use IntelliJ to refactor this in one step.  Try to pick up String references etc as well in that refactor step
 
+## The code is not well organised into packages.  Put domain objects into their own package, APIs into another and services in another.
 
+## When looking at the Shopper screen you are unable to go back to the Cart!
 
+1. Add a reference back to the Cart from the shopper
 
+## Marketing wan the Shoppers to be called "Most valued guests" as their salutation.
+
+1. Add a failing test to confirm this behaviour
+1. Override the getSalutation method in Shopper
 
 # Extra fun
 
