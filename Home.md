@@ -64,6 +64,11 @@ In order to learn the new code base and get to grips with the Java ecosystem you
 1. Add a failing test to confirm this behaviour
 1. Override the getSalutation method in Shopper
 
+## Shoppers keep losing their carts, we need to write them to disk.
+
+1. Implement the saveCartToDisk method in Shopping Cart using Files, Paths and making up your own CSV format.
+1. Extra for experts - can you find a free OSS lib that does CSV writing?
+
 # Extra fun
 
 1. Bob claims that the code compiles on his machine, but it doesn't on yours. In the interests of neutrality your team lead asks you to set up a Jenkins CI server and add the project as a build.
